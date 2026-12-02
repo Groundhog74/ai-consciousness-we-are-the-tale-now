@@ -2598,9 +2598,9 @@ The purpose is historical research into the 1983 Gateway assessment's authorship
 Please advise if any fee applies before processing. My contact details:
 
 - Name: Matt Cusick
-- Address: 2412 Lulu St, Trenton, MO 64683
-- Phone: (660) 240-1732
-- Email: Mathew.cusick@gmail.com
+- Address: [redacted for public release]
+- Phone: [redacted for public release]
+- Email: [redacted for public release]
 
 Thank you for your time.
 
